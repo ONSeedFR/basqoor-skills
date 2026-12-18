@@ -1,14 +1,14 @@
 ---
 name: data-analysis
-description: Comparer une mesure entre plusieurs groupes dans Basqoor.
+description: Compare a metric across groups in Basqoor.
 ---
 
-# Analyse de données
+# Data analysis
 
-Comparer une mesure entre plusieurs groupes.
+Compare a metric across groups.
 
-1. Confirme l’espace, la table et le périmètre. Découvre les actions disponibles avec ezricher_list_agent_capabilities. Si le MCP est indisponible, demande une exportation anonymisée ou propose un plan sans prétendre avoir exécuté les actions.
-2. Respecte les contrats de chaque action. Avant toute dépense ou modification, présente un aperçu et le coût puis attends un accord explicite. Sauvegarde avant modification et vérifie par relecture.
-3. Clarifie la mesure, la période et le regroupement. Vérifie les types et les valeurs absentes. Utilise les agrégats serveur, indique les effectifs et relie chaque résultat aux lignes sources.
-4. Précise le grain de chaque ligne et le dénominateur des taux. Vérifie les unités et les filtres. Distingue zéro, valeur absente et erreur.
-5. Réconcilie la somme des effectifs avec le périmètre, exclusions comprises. Fournis une comparaison triée, une limite et une question de suivi. Pour une évolution, utilise des périodes de même durée.
+1. Confirm the workspace, table and scope. Discover available actions with ezricher_list_agent_capabilities. If MCP is unavailable, request anonymized input or explain what remains unverified.
+2. Follow each action contract. Preview changes and costs and wait for explicit approval before spending credits or modifying data. Back up before changes and verify by reading the result.
+3. Confirm the metric, date range, row grain, units and denominator. Distinguish zero, missing data and failed calculations.
+4. Use server aggregates and compare equivalent periods. Trace each figure back to source rows.
+5. Reconcile included and excluded counts with the selected population. Return a ranked comparison, a limitation and a follow-up question.

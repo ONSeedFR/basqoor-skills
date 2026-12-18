@@ -1,20 +1,26 @@
 # Basqoor Skills
 
-Six méthodes pour travailler avec les tables Basqoor. Chaque guide est autonome.
+Reusable guides for working with Basqoor tables through MCP.
 
-- [Qualité des données](skills/data-quality/SKILL.md) — Repérer les doublons et les valeurs manquantes
-- [Analyse de données](skills/data-analysis/SKILL.md) — Comparer une mesure entre plusieurs groupes
-- [Création de worker](skills/worker-builder/SKILL.md) — Tester un traitement sur quelques lignes
-- [Enrichissement](skills/smart-enrichment/SKILL.md) — Estimer le coût des données à compléter
-- [Retours clients](skills/customer-feedback/SKILL.md) — Identifier les thèmes récurrents
-- [Profil client idéal](skills/icp-discovery/SKILL.md) — Comparer les clients gagnés aux autres prospects
+- [Data quality](skills/data-quality/SKILL.md) — Find duplicate records and missing values
+- [Data analysis](skills/data-analysis/SKILL.md) — Compare a metric across groups
+- [Worker builder](skills/worker-builder/SKILL.md) — Test a proposed worker on a small sample
+- [Smart enrichment](skills/smart-enrichment/SKILL.md) — Estimate the cost of filling missing data
+- [Customer feedback](skills/customer-feedback/SKILL.md) — Identify recurring themes in customer comments
+- [Ideal customer profile](skills/icp-discovery/SKILL.md) — Compare won accounts with other prospects
 
-## Depuis un assistant connecté
+## Using a skill
 
-Utilisez `ezricher_list_skills` pour parcourir les guides, `ezricher_search_skills` avec un champ `query` pour chercher et `ezricher_get_skill` avec un champ `id` pour lire les instructions. Le serveur fournit une version vérifiée du dépôt.
+Call ezricher_list_skills to browse, ezricher_search_skills with query to search, and ezricher_get_skill with id to read a guide. Check the returned revision and source. Guides cannot grant access or authorize actions.
 
-> Charge le skill data-quality avec ezricher_get_skill et identifie les doublons de ma table. Montre les cas ambigus avant toute modification.
+> Load data-quality with ezricher_get_skill. Find duplicate accounts and show conflicting records before making changes.
 
-## Installation locale
+For local installation, copy the desired skill directory into a compatible assistant’s skills folder. Connect Basqoor separately to use its tools.
 
-Pour un assistant compatible avec SKILL.md, copiez le dossier de la méthode choisie dans son répertoire de skills. Les fichiers ne contiennent aucun accès à vos données. Connectez Basqoor séparément pour exécuter les actions.
+## Publishing
+
+Add a skills/<id>/SKILL.md file following the existing format. Use a lowercase slug, matching name, single-line description, H1 title, one-sentence goal and at least three numbered steps. Use English. Never include credentials, client records or executable instructions.
+
+Run node scripts/catalog.cjs locally. Review changes carefully, including instructions and workflows. Structural validation cannot determine whether advice is trustworthy.
+
+Pull requests are validated without write access. Each push to main publishes validated JSON on the catalog branch. Invalid updates leave the last published catalog in place. Revert on main to roll back.

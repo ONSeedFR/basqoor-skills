@@ -1,14 +1,14 @@
 ---
 name: data-quality
-description: Repérer les doublons et les valeurs manquantes dans Basqoor.
+description: Find duplicate records and missing values in Basqoor.
 ---
 
-# Qualité des données
+# Data quality
 
-Repérer les doublons et les valeurs manquantes.
+Find duplicate records and missing values.
 
-1. Confirme l’espace, la table et le périmètre. Découvre les actions disponibles avec ezricher_list_agent_capabilities. Si le MCP est indisponible, demande une exportation anonymisée ou propose un plan sans prétendre avoir exécuté les actions.
-2. Respecte les contrats de chaque action. Avant toute dépense ou modification, présente un aperçu et le coût puis attends un accord explicite. Sauvegarde avant modification et vérifie par relecture.
-3. Choisis avec moi une clé stable. Compte les valeurs vides et les doublons exacts séparément. Présente les cas ambigus avec les identifiants sources et propose un aperçu sans supprimer de lignes.
-4. Normalise les espaces et la casse sur une copie de travail. Ne rapproche jamais deux lignes sur une clé vide. Distingue les doublons complets des clés identiques avec valeurs contradictoires.
-5. Pour trois lignes de même clé, compte un groupe et deux lignes excédentaires. Rends les totaux, le taux de remplissage par champ et les conflits à arbitrer.
+1. Confirm the workspace, table and scope. Discover available actions with ezricher_list_agent_capabilities. If MCP is unavailable, request anonymized input or explain what remains unverified.
+2. Follow each action contract. Preview changes and costs and wait for explicit approval before spending credits or modifying data. Back up before changes and verify by reading the result.
+3. Choose a stable key. Normalize whitespace and case on a working copy. Never merge on an empty key. Separate exact duplicates from records with conflicting values.
+4. Count missing values per field and duplicate groups separately. Three records with one key represent one group and two excess records.
+5. Report coverage, source row IDs and conflicts. Preview proposed changes without deleting records.

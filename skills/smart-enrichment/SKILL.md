@@ -1,14 +1,14 @@
 ---
 name: smart-enrichment
-description: Estimer le coût des données à compléter dans Basqoor.
+description: Estimate the cost of filling missing data in Basqoor.
 ---
 
-# Enrichissement
+# Smart enrichment
 
-Estimer le coût des données à compléter.
+Estimate the cost of filling missing data.
 
-1. Confirme l’espace, la table et le périmètre. Découvre les actions disponibles avec ezricher_list_agent_capabilities. Si le MCP est indisponible, demande une exportation anonymisée ou propose un plan sans prétendre avoir exécuté les actions.
-2. Respecte les contrats de chaque action. Avant toute dépense ou modification, présente un aperçu et le coût puis attends un accord explicite. Sauvegarde avant modification et vérifie par relecture.
-3. Identifie les champs vides et les clés fiables. Déduplique les recherches, vérifie les fournisseurs disponibles et donne le coût estimé et les exclusions avant tout appel externe.
-4. Priorise une source structurée déjà accessible. Vérifie les quotas et le tarif par tentative ou par succès. Calcule une borne haute en incluant les relances. Si le tarif manque, suspends le lancement.
-5. Présente lignes éligibles, clés uniques, coût maximal et couverture attendue. Après accord, vérifie un petit lot et conserve source et date. Isole les correspondances ambiguës et préserve les valeurs existantes.
+1. Confirm the workspace, table and scope. Discover available actions with ezricher_list_agent_capabilities. If MCP is unavailable, request anonymized input or explain what remains unverified.
+2. Follow each action contract. Preview changes and costs and wait for explicit approval before spending credits or modifying data. Back up before changes and verify by reading the result.
+3. Identify missing fields and reliable lookup keys. Prefer available structured sources. Deduplicate requests and preserve existing values.
+4. Check quotas and pricing per attempt or success. Estimate the maximum cost including retries. Stop if pricing is unknown.
+5. Report eligible rows, unique keys, exclusions and expected coverage. After approval, verify a small batch, record source and date, and isolate ambiguous matches.

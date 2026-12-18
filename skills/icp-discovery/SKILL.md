@@ -1,14 +1,14 @@
 ---
 name: icp-discovery
-description: Comparer les clients gagnés aux autres prospects dans Basqoor.
+description: Compare won accounts with other prospects in Basqoor.
 ---
 
-# Profil client idéal
+# Ideal customer profile
 
-Comparer les clients gagnés aux autres prospects.
+Compare won accounts with other prospects.
 
-1. Confirme l’espace, la table et le périmètre. Découvre les actions disponibles avec ezricher_list_agent_capabilities. Si le MCP est indisponible, demande une exportation anonymisée ou propose un plan sans prétendre avoir exécuté les actions.
-2. Respecte les contrats de chaque action. Avant toute dépense ou modification, présente un aperçu et le coût puis attends un accord explicite. Sauvegarde avant modification et vérifie par relecture.
-3. Définis la réussite et la période. Compare les taux par segment avec les effectifs et les données manquantes. Signale les petits échantillons et les biais de sélection.
-4. Travaille au niveau compte. Sépare les opportunités ouvertes des décisions closes. Écarte les attributs renseignés après la vente et toute caractéristique personnelle sensible.
-5. Compare gagnés / (gagnés + perdus) au taux global. Marque les segments sans décision comme non mesurables. Propose deux hypothèses à valider sur une autre période, avec leurs contre-exemples.
+1. Confirm the workspace, table and scope. Discover available actions with ezricher_list_agent_capabilities. If MCP is unavailable, request anonymized input or explain what remains unverified.
+2. Follow each action contract. Preview changes and costs and wait for explicit approval before spending credits or modifying data. Back up before changes and verify by reading the result.
+3. Define success and the time window at account level. Separate open opportunities from closed decisions. Exclude sensitive personal traits and attributes only known after the sale.
+4. Compare wins divided by wins plus losses for each segment against the overall rate. Report sample sizes, missing data and selection bias. Mark segments without decisions as unmeasurable.
+5. Propose two hypotheses to test on another period and identify counterexamples. Avoid causal claims.
